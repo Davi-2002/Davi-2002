@@ -2,7 +2,7 @@
 **`Aprendendo Desenvolvimento Fullstack`**
 
 - 🌱 Atualmente estudando: Angular / ASP.NET 
-- 🎯 Quero aprender: Docker / Kubernetes / Assemblyx86 / Jira
+- 🎯 Quero aprender: Docker / Kubernetes / Autenticação / Assemblyx86 / Jira / RabbitMQ
 
 ![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Davi-2002&layout=compact&bg_color=-30,1B0A26,000000&title_color=fff&text_color=fff&locale=pt-br)
 
